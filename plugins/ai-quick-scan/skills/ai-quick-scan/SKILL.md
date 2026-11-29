@@ -45,6 +45,26 @@ Research with web search and fetch; open the pages you cite. Cover:
 | Tech stack and marketing | Website stack, Meta Ad Library | same |
 | Market context | Local news, city open data, industry press | same |
 
+### Instagram and other social profiles
+
+Instagram blocks web fetch (robots.txt) and shows a login wall, so check it in this order and say which way you used:
+1. **Find the account.** Web search `"<company>" instagram`, `site:instagram.com <company> <city>`, and the links on the company website, Google Business profile, Airbnb/Booking listing. Confirm it is the company's account (name, city, link in bio), not a namesake.
+2. **Read the profile in a browser, if one is available** (Claude in Chrome, the built-in browser or the cloud browser; the person's own login is fine). Open only the company's public profile and its recent posts. Do not log in for the person, do not follow, like, comment or message, and do not open private accounts or employees' personal profiles.
+3. **No browser:** ask the person for 2-3 screenshots (profile header, grid, one recent post with comments) and read them.
+4. **Ads:** check Meta Ad Library (facebook.com/ads/library) for active Instagram/Facebook ads by the page.
+
+Capture for the dossier:
+| Signal | What it tells the audit |
+|---|---|
+| Followers, posts, date of last post, posting frequency | Is social a real channel or abandoned? |
+| Bio: link in bio, booking/WhatsApp/DM as the contact path | How leads arrive; DM-only booking = manual work and a chatbot/auto-reply case |
+| Comments and DMs: unanswered questions, response time, repeated questions (prices, availability) | Lead handling and FAQ automation potential |
+| Content: who makes it, formats (Reels, carousels), language(s), consistency | Content-production case (drafts, captions, translations) |
+| Active ads in Meta Ad Library | Marketing spend and lead volume to handle |
+| Highlights / reviews / UGC | Reputation; recurring complaints as for other reviews |
+
+Turn findings into hypotheses only when they point to manual work (e.g. "prices answered by hand in DMs", "no posts for 8 months") and into call questions otherwise ("who answers DMs, how many a week?"). Do the same for Facebook, TikTok and LinkedIn company pages when the business uses them.
+
 Rules:
 - Company-level data and public register roles only. Do not collect private life details or personal data of employees. Do not look up the private address or family of anyone.
 - Every fact gets a link. Unknown = write "not found" and turn it into a call question.
